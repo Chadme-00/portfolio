@@ -1,0 +1,100 @@
+/* Reset and Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  line-height: 1.6;
+  font-size: 16px;
+  background-color: #f2f4f8;
+  color: #333;
+}
+
+/* Header */
+header {
+  background: linear-gradient(to right, #4b6cb7, #182848);
+  color: #fff;
+  text-align: center;
+  padding: 2rem 1rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+  font-size: 2.5rem;
+  letter-spacing: 1px;
+}
+
+/* Main Content */
+main {
+  max-width: 1000px;
+  margin: 3rem auto;
+  padding: 2rem;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Profile Section */
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.photo {
+  flex: 1;
+  text-align: center;
+}
+
+.photo img {
+  max-width: 200px;
+  height: auto;
+  border-radius: 50%;
+  border: 5px solid #4b6cb7;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.bio {
+  flex: 2;
+}
+
+.bio h2 {
+  font-size: 2rem;
+  color: #4b6cb7;
+  margin-bottom: 1rem;
+}
+
+.bio p {
+  font-size: 1.1rem;
+  color: #555;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 1.5rem;
+  background-color: #182848;
+  color: #fff;
+  font-size: 0.9rem;
+  margin-top: 4rem;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 768px) {
+  .profile {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .bio {
+    padding-top: 1rem;
+  }
+
+  .photo img {
+    max-width: 150px;
+  }
+}
